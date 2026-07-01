@@ -7,6 +7,8 @@
 > persistent, system-level change in agentic systems through autonomous or human-involved selective pressure.
 >
 > Some papers appear under multiple substrates when they contribute to more than one.
+>
+> This paper list accompanies a [survey paper (PDF)](Agentic_Evolution__From_Self_Improving_Agents_to_Co_Evolving_Human__AI_Systems.pdf) on agentic evolution.
 
 ## Legend
 
