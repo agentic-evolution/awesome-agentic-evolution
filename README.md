@@ -8,7 +8,7 @@
 >
 > Some papers appear under multiple substrates when they contribute to more than one.
 >
-> This paper list accompanies a [survey paper (PDF)](Agentic_Evolution__From_Self_Improving_Agents_to_Co_Evolving_Human__AI_Systems.pdf) on agentic evolution.
+> This paper list accompanies a [survey paper](https://www.microsoft.com/en-us/research/publication/agentic-evolution-from-self-improving-agents-to-co-evolving-human-ai-systems/) on agentic evolution.
 
 ## Legend
 
