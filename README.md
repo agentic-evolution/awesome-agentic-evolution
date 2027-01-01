@@ -53,6 +53,8 @@
   *Nie et al.* arXiv 2026. [[paper](https://arxiv.org/abs/2603.23994)]
 - **"JTPRO: A Joint Tool-Prompt Reflective Optimization Framework for Language Agents"**  
   *Ghoshal et al.* arXiv 2026. [[paper](https://arxiv.org/abs/2604.19821)]
+- **"Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations"**  
+  *Wang et al.* EMNLP 2025. [[paper](https://arxiv.org/abs/2509.16457)]
 - **"Optimizing Generative AI by Backpropagating Language Model Feedback"**  
   *Yuksekgonul et al.* Nature 2025. [[paper](https://doi.org/10.1038/s41586-025-08661-4)]
 - **"REVOLVE: Optimizing AI Systems by Tracking Response Evolution in Textual Optimization"**  
@@ -786,6 +788,8 @@
   *Qu et al.* arXiv 2026. [[paper](https://arxiv.org/abs/2604.01658)]
 - **"AutoAgent: Evolving Cognition and Elastic Memory Orchestration for Adaptive Agents"**  
   *Wang et al.* arXiv 2026. [[paper](https://arxiv.org/abs/2603.09716)]
+- **"Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction"**  
+  *Wang et al.* arXiv 2026. [[paper](https://arxiv.org/abs/2611.10439)]
 - **"Forage V2: Knowledge Evolution and Transfer in Autonomous Agent Organizations"**  
   *Xie* arXiv 2026. [[paper](https://arxiv.org/abs/2604.19837)]
 - **"G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems"**  
